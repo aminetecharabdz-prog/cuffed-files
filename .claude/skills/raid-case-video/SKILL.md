@@ -21,6 +21,15 @@ The user (Arabic speaker, US-market TikTok channel CUFFED FILES) sends a **short
 - Single render pass (`--concurrency=2`), quiet logs (`2>&1 | tail -5`). Don't print long outputs.
 - Collect the user's notes in one round; don't re-render for each small note. One conversation per video.
 
+## 1b. MAXIMUM usage saving (user's standing order)
+- Replies to the user: 1–3 short Arabic lines. No explanations, no progress commentary, no plans unless asked.
+- Never open the same image or file twice. Never read big code files fully — edit with targeted replacements.
+- Images opened per video: at most 3 (1 contact sheet, 1 test-frame grid, 1 thumbnail check), each small (≤1024 px).
+- All commands silent: redirect logs to files, print only a final one-line status.
+- Write the Remotion composition in one go from the template, then render; fix only real problems.
+- No scheduled check-ins, no subagents, no web searches unless a fact on screen truly needs verifying.
+- Don't ask questions unless something is truly blocking; pick the best option and say it in one line.
+
 ## 2. Pick the story (≤ 60 s)
 Keep only the strong points, but the story must stay **clear** (who, what happened, how it ends). Structure:
 - **0–3 s HOOK** (section 3)
