@@ -1,0 +1,6 @@
+work/
+output/
+inbox/*.mp4
+inbox/*.mov
+node_modules/
+*.mp4
