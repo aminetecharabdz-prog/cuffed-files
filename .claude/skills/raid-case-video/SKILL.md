@@ -1,6 +1,6 @@
 ---
 name: raid-case-video
-description: "Edit a short police/raid clip (COPS, bodycam, 3–4 min) into a ≤60 s vertical TikTok case video for CUFFED FILES in the approved RAID style (v4 · light design · big video · strong hook), plus its thumbnail. Use when the user sends a raid/arrest video, or says new video / نيو فيديو / فيديو جديد / فيديو شديد."
+description: "Edit a short police/raid clip (COPS, bodycam, 3–4 min) into a ≤90 s vertical TikTok case video for CUFFED FILES in the approved RAID style (v4 · light design · big video · strong hook), plus its thumbnail. Use when the user sends a raid/arrest video, or says new video / نيو فيديو / فيديو جديد / فيديو شديد."
 ---
 
 # RAID case video — v4 (short, light, strong hook)
@@ -8,7 +8,7 @@ description: "Edit a short police/raid clip (COPS, bodycam, 3–4 min) into a �
 The user (Arabic speaker, US-market TikTok channel CUFFED FILES) sends a **short** police clip (3–4 min, COPS / bodycam). Claude does everything: picks the moments, cuts, composes, subtitles, light motion graphics, SFX, thumbnail. Reply in Arabic, short. Never ask him to cut by timestamps.
 
 ## 0. The four rules of v4 (user's latest orders — they override everything older)
-1. **Final video ≤ 60 s** (target 45–58 s). Never longer. One clip → one video.
+1. **Final video ≤ 90 s** (target 60–85 s, owner 8 Dec 2026). Never longer. One clip → one video. Motion graphics clean and excellent but FEW: no extra details, no clutter (the old long, over-detailed videos were wrong).
 2. **Light design, at the top only.** No bottom panels, no clue grid, no lifts, no maps, no big polls. Only: background, header at the top, the video with its police light ring, subtitles, a few small stamps. Less design = less usage.
 3. **Very strong hook** (section 3).
 4. **Bottom = TikTok blind zone.** Nothing important below y = 1480 or right of x = 940 (TikTok writes the caption/username there and puts its buttons on the right). Everything is raised up and the **video is bigger** (section 4).
@@ -30,12 +30,12 @@ The user (Arabic speaker, US-market TikTok channel CUFFED FILES) sends a **short
 - No scheduled check-ins, no subagents, no web searches unless a fact on screen truly needs verifying.
 - Don't ask questions unless something is truly blocking; pick the best option and say it in one line.
 
-## 2. Pick the story (≤ 60 s)
+## 2. Pick the story (≤ 90 s)
 Keep only the strong points, but the story must stay **clear** (who, what happened, how it ends). Structure:
 - **0–3 s HOOK** (section 3)
 - **~3–10 s SETUP**: why police are there (call, stop, warrant) — one sentence.
-- **~10–45 s ESCALATION**: the 2–4 strongest moments in order (lie, discovery, run, resist, evidence found).
-- **~45–55 s OUTCOME**: arrest / charge / funny last line.
+- **~10–70 s ESCALATION**: the 3–5 strongest moments in order (lie, discovery, run, resist, evidence found).
+- **~70–85 s OUTCOME**: arrest / charge / funny last line.
 - **last 3 s END CARD**.
 Every cut must keep cause → effect. If a jump would confuse, add a small top caption ("MINUTES LATER…", "THEN THEY SEARCHED THE CAR") for 1.5 s. Know exactly what you keep and why — no random compression.
 
@@ -89,7 +89,12 @@ Check before choosing and before rendering; when in doubt cut or skip, and tell 
 - If ffmpeg / faster-whisper / Chrome are missing, install them first (pip needs `--break-system-packages`).
 
 ## 11. Delivery
-Send in one go: **MP4 + thumbnail JPG** + TikTok **title**, **description (ready to paste)** and **5 hashtags** (all clean words). Then a 2-line Arabic note: hook chosen + length. Save finished files in `output/CASE-NN/` too.
+Send in one go: **MP4 + thumbnail JPG** + ONE ready-to-paste **TikTok caption** (all clean words), in this exact format (owner rule, 8 Dec 2026):
+  1. Hook line, max ~80 characters (shows before "more"), with the main search keyword (e.g. "traffic stop", "bodycam", "arrest").
+  2. 1–2 short sentences of context with words people search; whole caption ~150–300 characters before hashtags. Tease, never spoil the ending.
+  3. A question that makes people comment ("Guilty or set up?").
+  4. Last line only: exactly 5 hashtags = 2 broad (#police #bodycam) + 2 case-specific + #cuffedfiles. No random or extra hashtags.
+Then save everything to Google Drive as CLAUDE.md says. Then a 2-line Arabic note: hook chosen + length. Save finished files in `output/CASE-NN/` too.
 When the user gives a style note he approves, apply it now AND update this file.
 
 ## 12. Video tracker (only if the Artifact tools are available in this session)
