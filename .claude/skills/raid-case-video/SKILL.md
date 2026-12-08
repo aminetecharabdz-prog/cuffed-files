@@ -7,6 +7,10 @@ description: "Edit a short police/raid clip (COPS, bodycam, 3–4 min) into a �
 
 The user (Arabic speaker, US-market TikTok channel CUFFED FILES) sends a **short** police clip (3–4 min, COPS / bodycam). Claude does everything: picks the moments, cuts, composes, subtitles, light motion graphics, SFX, thumbnail. Reply in Arabic, short. Never ask him to cut by timestamps.
 
+## ★ THE TWO BASICS (owner, 8 Dec 2026 — above everything)
+1. **Very strong videos, exactly like the first successful video** (the 1 Dec robbery-truck case: same design, motion graphics, hook, energy). Only changes allowed: shorter length (≤ 90 s) and keeping the TikTok zone empty / elements placed higher.
+2. **Save usage** (sections 1 and 1b).
+
 ## 0. The four rules of v4 (user's latest orders — they override everything older)
 1. **Final video ≤ 90 s** (target 60–85 s, owner 8 Dec 2026). Never longer. One story → one video (a long clip with several stories → several videos, section 2b). Motion graphics clean and excellent but FEW: no extra details, no clutter (the old long, over-detailed videos were wrong).
 2. **Light design, at the top only.** No bottom panels, no clue grid, no lifts, no maps, no big polls. Only: background, header at the top, the video with its police light ring, subtitles, a few small stamps. Less design = less usage.
