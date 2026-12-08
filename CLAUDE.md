@@ -16,12 +16,12 @@ The owner posts from his phone using Google Drive. After sending him the MP4 and
 1. List the CUFFED FILES folder `1F3_ztl9MgNByYD5jCOSyPFyNNvvYVdY2` with the Google_Drive search_files tool
    (query `parentId = '1F3_ztl9MgNByYD5jCOSyPFyNNvvYVdY2' and mimeType = 'application/vnd.google-apps.folder'`).
    N = highest X in folder titles `CUFFED_FILES_vX` + 1 (1 if none). NAME = `CUFFED_FILES_vN`.
-2. Create folder NAME there (contentMimeType `application/vnd.google-apps.folder`) and put in it exactly 3 files:
-   - `NAME.mp4`: copy the final video to `/home/claude/NAME.mp4`, `sha256sum` it, create_file with base64Content
-     `sha256:<hex>:/home/claude/NAME.mp4`, contentMimeType `video/mp4`, disableConversionToGoogleType true (file reference, never real base64).
-   - `NAME - thumbnail.jpg`: the rendered thumbnail, same way (copy to `/home/claude/`, contentMimeType `image/jpeg`).
-   - `NAME - TikTok.txt`: only the TikTok caption below (textContent, contentMimeType `text/plain`, disableConversionToGoogleType true).
-3. Tell him in one line: «✅ حُفظ في Drive: CUFFED FILES / NAME».
+2. Create folder NAME there (contentMimeType `application/vnd.google-apps.folder`) and put in it:
+   - `NAME - thumbnail.jpg`: copy the rendered thumbnail to `/home/claude/`, `sha256sum` it, create_file with base64Content
+     `sha256:<hex>:/home/claude/<file>.jpg`, contentMimeType `image/jpeg`, disableConversionToGoogleType true (file reference, never real base64).
+   - `NAME - TikTok.txt`: only the TikTok caption (textContent, contentMimeType `text/plain`, disableConversionToGoogleType true).
+   Do NOT upload the video (the connector carries only ~7.5 MB; never compress it): the owner downloads it from the chat and puts it in the folder himself.
+3. Tell him in one line: «📁 Drive: CUFFED FILES / NAME — ارفع الفيديو في هذا المجلد».
 
 ## Usage
 Keep usage low: read the transcript before images, few frames, one render, short replies.
