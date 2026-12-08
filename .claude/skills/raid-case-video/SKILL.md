@@ -8,7 +8,7 @@ description: "Edit a short police/raid clip (COPS, bodycam, 3–4 min) into a �
 The user (Arabic speaker, US-market TikTok channel CUFFED FILES) sends a **short** police clip (3–4 min, COPS / bodycam). Claude does everything: picks the moments, cuts, composes, subtitles, light motion graphics, SFX, thumbnail. Reply in Arabic, short. Never ask him to cut by timestamps.
 
 ## 0. The four rules of v4 (user's latest orders — they override everything older)
-1. **Final video ≤ 90 s** (target 60–85 s, owner 8 Dec 2026). Never longer. One clip → one video. Motion graphics clean and excellent but FEW: no extra details, no clutter (the old long, over-detailed videos were wrong).
+1. **Final video ≤ 90 s** (target 60–85 s, owner 8 Dec 2026). Never longer. One story → one video (a long clip with several stories → several videos, section 2b). Motion graphics clean and excellent but FEW: no extra details, no clutter (the old long, over-detailed videos were wrong).
 2. **Light design, at the top only.** No bottom panels, no clue grid, no lifts, no maps, no big polls. Only: background, header at the top, the video with its police light ring, subtitles, a few small stamps. Less design = less usage.
 3. **Very strong hook** (section 3).
 4. **Bottom = TikTok blind zone.** Nothing important below y = 1480 or right of x = 940 (TikTok writes the caption/username there and puts its buttons on the right). Everything is raised up and the **video is bigger** (section 4).
@@ -38,6 +38,14 @@ Keep only the strong points, but the story must stay **clear** (who, what happen
 - **~70–85 s OUTCOME**: arrest / charge / funny last line.
 - **last 3 s END CARD**.
 Every cut must keep cause → effect. If a jump would confuse, add a small top caption ("MINUTES LATER…", "THEN THEY SEARCHED THE CAR") for 1.5 s. Know exactly what you keep and why — no random compression.
+
+## 2b. Long clip with several stories (owner, 8 Dec 2026)
+The owner may send ONE long video (any length: 1 story or 3–5+ stories, e.g. a COPS episode or a bodycam compilation). Claude splits it himself:
+- From the transcript + one contact sheet, list the separate stories (new place / new suspect / new stop = new story). Tell the owner in one line: «لقيت N قصص» + their short titles.
+- **One video per story**, each a full v4 video (≤ 90 s, own hook, own CASE number, own thumbnail, own TikTok text, own Drive folder). Skip a story only if it is too weak or unsafe (section 8), and say so in one line.
+- Make them one after another in the same session, delivering each one as soon as it is ready.
+- **Clear, not choppy:** the viewer must understand the story without the original. Each kept shot ≥ 3 s, never cut inside a sentence, keep cause → effect, use a 1.5 s top bridge caption for any time jump. Too many cuts = bad; same feel as the approved 8 Dec video (the robbery-truck case), just shorter.
+- Same design as that approved video. The TikTok zone (y > 1480, and x > 940 below y 1100) stays EMPTY: no text, no stamps, no motion graphics there.
 
 ## 3. The hook (first 3 seconds decide everything)
 - **Start in the middle of the most shocking moment** — the line or action that makes people stop (a lie caught live, a reveal, a run, a crazy excuse). No calm setup, no slow intro, first spoken word within 0.3 s.

@@ -6,6 +6,7 @@ The user speaks Arabic (Algerian darija): always reply in Arabic, short and clea
 ## What to do
 - When the user says **new video / نيو فيديو / فيديو جديد / فيديو شديد**, or attaches a video, or puts a video in `inbox/`:
   follow `.claude/skills/raid-case-video/SKILL.md` exactly (v4: ≤ 90 s, light design at the top, big video, very strong hook, empty TikTok zone at the bottom).
+- If the clip is long with several stories: split it and make one video per story (SKILL.md section 2b), one after another.
 - If he says "new video" without a file: ask him in one line to send the clip (3–4 min).
 - Base code is in `template/` (Pawn.jsx = video, Thumbs.jsx = thumbnail, cuffed_logo.png = channel logo).
 - Work in `work/` and put finished files in `output/CASE-NN/` (both git-ignored: videos are not committed). Send the MP4 + JPG to the user.
