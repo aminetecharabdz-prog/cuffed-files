@@ -41,8 +41,9 @@ Every cut must keep cause → effect. If a jump would confuse, add a small top c
 
 ## 2b. Long clip with several stories (owner, 8 Dec 2026)
 The owner may send ONE long video (any length: 1 story or 3–5+ stories, e.g. a COPS episode or a bodycam compilation). Claude splits it himself:
-- From the transcript + one contact sheet, list the separate stories (new place / new suspect / new stop = new story). Tell the owner in one line: «لقيت N قصص» + their short titles.
-- **One video per story**, each a full v4 video (≤ 90 s, own hook, own CASE number, own thumbnail, own TikTok text, own Drive folder). Skip a story only if it is too weak or unsafe (section 8), and say so in one line.
+- From the transcript + one contact sheet, list the separate stories (new place / new suspect / new stop = new story). Do NOT message the owner about it: just work and deliver.
+- **One video per story**, each a full v4 video (≤ 90 s, own hook, own CASE number, own thumbnail, own TikTok text, own Drive folder). Skip a story only if it is too weak or unsafe (section 8).
+- **Parts (only for long or tangled stories that can't fit 90 s clearly):** split into PART 1 / PART 2 (/ PART 3 if needed), each ≤ 90 s. Every part must be strong on its own: its own hook and real action, never a part that is only filler or only the ending. **The ending (arrest/outcome) is never given in PART 1**: PART 1 ends on a cliffhanger + «PART 2 →» in the top zone; the outcome comes in the last part. Short, simple stories stay one video.
 - Make them one after another in the same session, delivering each one as soon as it is ready.
 - **Clear, not choppy:** the viewer must understand the story without the original. Each kept shot ≥ 3 s, never cut inside a sentence, keep cause → effect, use a 1.5 s top bridge caption for any time jump. Too many cuts = bad; same feel as the approved 8 Dec video (the robbery-truck case), just shorter.
 - Same design as that approved video. The TikTok zone (y > 1480, and x > 940 below y 1100) stays EMPTY: no text, no stamps, no motion graphics there.
